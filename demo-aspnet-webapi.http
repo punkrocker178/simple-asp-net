@@ -1,0 +1,6 @@
+@demo_aspnet_webapi_HostAddress = http://localhost:5090
+
+GET {{demo_aspnet_webapi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
